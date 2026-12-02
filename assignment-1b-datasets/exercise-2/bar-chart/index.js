@@ -72,7 +72,17 @@ d3.csv(
       .attr("height", function (d) {
         return height - yScale(d.value);
       })
-      .attr("fill", "steelblue");
+      .attr("fill", "steelblue")
+      .on('mouseover', function (d, i) {
+          d3.select(this).transition()
+               .duration('50')
+               .attr('opacity', '.85')
+      })
+      .on('mouseout', function (d, i) {
+          d3.select(this).transition()
+               .duration('50')
+               .attr('opacity', '1');
+      });
 
     // X axis
     chart
