@@ -1,0 +1,4 @@
+.region path:hover {
+  stroke: #00bcd4;
+  stroke-width: 5px;
+}
